@@ -1,0 +1,37 @@
+{
+  "name": "turbophp-org/database",
+  "description": "TurboPHP 框架数据库操作库，提供统一的 ORM 与查询接口，支持多数据库驱动和事务管理。",
+  "license": "Apache-2.0",
+  "keywords": [
+    "php",
+    "turbophp",
+    "framework",
+    "database",
+    "orm",
+    "query",
+    "sql"
+  ],
+  "homepage": "https://turbophp.org",
+  "support": {
+    "issues": "https://github.com/turbophp-org/database/issues",
+    "source": "https://github.com/turbophp-org/database",
+    "docs": "https://turbophp.org/docs",
+    "pull-request": "https://github.com/turbophp-org/database/pulls"
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "TurboPHP\\Database\\": "src/"
+    }
+  },
+  "config": {
+    "sort-packages": true
+  },
+  "extra": {
+    "branch-alias": {
+      "dev-main": "1.0-dev"
+    }
+  }
+}
